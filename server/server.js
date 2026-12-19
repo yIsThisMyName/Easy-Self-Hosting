@@ -85,7 +85,7 @@ try {
         console.log("\nServer is running!");
         console.log(`Local: http://localhost:${PORT}`);
         console.log(`External: http://${externalIP}:${PORT}`);
-        sendToApp({ type: "event", name: "ready", localUrl: "http://localhost:8080" });
+        sendToApp({ type: "event", name: "ready", localUrl: "http://localhost:"+PORT });
     });
 
 } catch (error) {
